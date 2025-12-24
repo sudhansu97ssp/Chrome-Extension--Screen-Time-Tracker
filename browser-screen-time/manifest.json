@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Local Browser Screen Time",
+  "version": "0.1.0",
+  "description": "Local-only browser usage analytics",
+  "permissions": ["tabs", "storage", "idle"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
